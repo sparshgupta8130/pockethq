@@ -1,0 +1,29 @@
+# secrets & local config
+.env
+
+# data (SQLite DB + WAL, produced reports/media)
+data/
+outputs/
+*.db
+*.db-shm
+*.db-wal
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# node / RN (the mobile/ tree has its own .gitignore too)
+node_modules/
+mobile/android/.gradle/
+mobile/android/app/build/
+mobile/ios/Pods/
+*.keystore
+gradle.properties
+
+# os / editor
+.DS_Store
+.idea/
+.vscode/

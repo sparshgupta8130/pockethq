@@ -1,0 +1,30 @@
+{
+  "_comment": "PLACEHOLDER Firebase config — structurally valid so the google-services Gradle plugin and the build succeed, but NOT tied to a real project. Replace with your own google-services.json (Firebase console → add Android app with package com.pockethq.app) to actually receive FCM push. Push is optional; the app works without it.",
+  "project_info": {
+    "project_number": "000000000000",
+    "project_id": "your-firebase-project",
+    "storage_bucket": "your-firebase-project.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:000000000000:android:0000000000000000000000",
+        "android_client_info": {
+          "package_name": "com.pockethq.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "REPLACE_WITH_YOUR_FIREBASE_ANDROID_API_KEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
